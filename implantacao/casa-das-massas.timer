@@ -1,0 +1,11 @@
+[Unit]
+Description=Atualização diária da Casa das Massas às 10h de Brasília
+
+[Timer]
+OnCalendar=*-*-* 10:00:00 America/Sao_Paulo
+AccuracySec=1s
+Persistent=true
+Unit=casa-das-massas.service
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,7 @@
+{
+  "pedidos": [],
+  "estornos": [
+    {"canal": "direto", "id": "E01", "pedido_id": "P100", "data": "2026-12-01", "valor_centavos": 1500, "motivo": "Item entregue incorretamente"},
+    {"canal": "direto", "id": "E02", "pedido_id": "P100", "data": "2026-12-01", "valor_centavos": 500, "motivo": "Ajuste no valor devolvido"}
+  ]
+}

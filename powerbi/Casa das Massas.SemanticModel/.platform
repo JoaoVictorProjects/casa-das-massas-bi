@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Casa das Massas"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "30170251-63e7-43de-af24-9daf1fbde1d7"
+  }
+}

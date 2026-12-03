@@ -1,0 +1,132 @@
+{
+  "pedidos": [
+    {
+      "canal": "direto",
+      "id": "NOV086",
+      "cliente_id": "C006",
+      "status": "confirmado",
+      "confirmado_em": "2026-11-29",
+      "atualizado_em": "2026-11-29T21:54:00-03:00",
+      "desconto_centavos": 0,
+      "itens": [
+        {
+          "id": "M04",
+          "produto": "Espaguete à bolonhesa",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3490
+        },
+        {
+          "id": "M05",
+          "produto": "Penne ao molho de tomate e manjericão",
+          "quantidade": 1,
+          "preco_unitario_centavos": 2990
+        },
+        {
+          "id": "S02",
+          "produto": "Pudim de leite",
+          "quantidade": 1,
+          "preco_unitario_centavos": 1290
+        }
+      ]
+    },
+    {
+      "canal": "direto",
+      "id": "NOV087",
+      "cliente_id": "C012",
+      "status": "confirmado",
+      "confirmado_em": "2026-11-29",
+      "atualizado_em": "2026-11-29T21:02:00-03:00",
+      "desconto_centavos": 700,
+      "itens": [
+        {
+          "id": "B01",
+          "produto": "Refrigerante em lata (350 ml)",
+          "quantidade": 1,
+          "preco_unitario_centavos": 690
+        },
+        {
+          "id": "M02",
+          "produto": "Lasanha de frango com requeijão",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3790
+        },
+        {
+          "id": "M05",
+          "produto": "Penne ao molho de tomate e manjericão",
+          "quantidade": 1,
+          "preco_unitario_centavos": 2990
+        }
+      ]
+    },
+    {
+      "canal": "direto",
+      "id": "NOV088",
+      "cliente_id": "C010",
+      "status": "confirmado",
+      "confirmado_em": "2026-11-29",
+      "atualizado_em": "2026-11-29T18:24:00-03:00",
+      "desconto_centavos": 0,
+      "itens": [
+        {
+          "id": "M02",
+          "produto": "Lasanha de frango com requeijão",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3790
+        },
+        {
+          "id": "M11",
+          "produto": "Conchiglione de quatro queijos",
+          "quantidade": 1,
+          "preco_unitario_centavos": 4490
+        }
+      ]
+    },
+    {
+      "canal": "direto",
+      "id": "NOV089",
+      "cliente_id": "C004",
+      "status": "confirmado",
+      "confirmado_em": "2026-11-29",
+      "atualizado_em": "2026-11-29T12:21:00-03:00",
+      "desconto_centavos": 500,
+      "itens": [
+        {
+          "id": "B03",
+          "produto": "Guaravita",
+          "quantidade": 1,
+          "preco_unitario_centavos": 350
+        },
+        {
+          "id": "M03",
+          "produto": "Lasanha de berinjela",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3690
+        },
+        {
+          "id": "M08",
+          "produto": "Nhoque de batata ao sugo",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3290
+        }
+      ]
+    },
+    {
+      "canal": "marketplace",
+      "id": "NOV090",
+      "cliente_id": "C018",
+      "status": "confirmado",
+      "confirmado_em": "2026-11-29",
+      "atualizado_em": "2026-11-29T18:05:00-03:00",
+      "desconto_centavos": 500,
+      "itens": [
+        {
+          "id": "M01",
+          "produto": "Lasanha à bolonhesa",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3990
+        }
+      ]
+    }
+  ],
+  "estornos": []
+}

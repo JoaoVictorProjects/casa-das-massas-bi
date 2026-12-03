@@ -1,0 +1,35 @@
+{
+  "name": "Casa das Massas",
+  "dataColors": [
+    "#A3422B",
+    "#36594B",
+    "#A96530",
+    "#675876",
+    "#50767C",
+    "#8F6F38",
+    "#7D5347"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#5E5149",
+  "tableAccent": "#A3422B",
+  "good": "#36594B",
+  "neutral": "#A96530",
+  "bad": "#A3422B",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#000000",
+      "fontSize": 30
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#5E5149",
+      "fontSize": 13
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "color": "#5E5149",
+      "fontSize": 10
+    }
+  }
+}

@@ -1,0 +1,20 @@
+[
+  {"codigo":"M01","categoria":"Lasanhas","nome":"Lasanha à bolonhesa","preco_centavos":3990},
+  {"codigo":"M02","categoria":"Lasanhas","nome":"Lasanha de frango com requeijão","preco_centavos":3790},
+  {"codigo":"M03","categoria":"Lasanhas","nome":"Lasanha de berinjela","preco_centavos":3690},
+  {"codigo":"M04","categoria":"Massas","nome":"Espaguete à bolonhesa","preco_centavos":3490},
+  {"codigo":"M05","categoria":"Massas","nome":"Penne ao molho de tomate e manjericão","preco_centavos":2990},
+  {"codigo":"M06","categoria":"Massas","nome":"Fettuccine Alfredo","preco_centavos":3690},
+  {"codigo":"M07","categoria":"Massas","nome":"Penne com frango e brócolis","preco_centavos":3890},
+  {"codigo":"M08","categoria":"Nhoques","nome":"Nhoque de batata ao sugo","preco_centavos":3290},
+  {"codigo":"M09","categoria":"Nhoques","nome":"Nhoque de batata à bolonhesa","preco_centavos":3790},
+  {"codigo":"M10","categoria":"Massas recheadas","nome":"Ravióli de ricota e espinafre","preco_centavos":3990},
+  {"codigo":"M11","categoria":"Massas recheadas","nome":"Conchiglione de quatro queijos","preco_centavos":4490},
+  {"codigo":"A01","categoria":"Acompanhamentos","nome":"Pão de alho gratinado","preco_centavos":990},
+  {"codigo":"A02","categoria":"Acompanhamentos","nome":"Focaccia de alecrim","preco_centavos":1190},
+  {"codigo":"S01","categoria":"Sobremesas","nome":"Tiramisù","preco_centavos":1790},
+  {"codigo":"S02","categoria":"Sobremesas","nome":"Pudim de leite","preco_centavos":1290},
+  {"codigo":"B01","categoria":"Bebidas","nome":"Refrigerante em lata (350 ml)","preco_centavos":690},
+  {"codigo":"B02","categoria":"Bebidas","nome":"Água com gás (500 ml)","preco_centavos":500},
+  {"codigo":"B03","categoria":"Bebidas","nome":"Guaravita","preco_centavos":350}
+]

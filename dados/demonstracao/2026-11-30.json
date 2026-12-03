@@ -1,0 +1,17 @@
+{
+  "pedidos": [
+    {
+      "canal": "direto",
+      "id": "P100",
+      "cliente_id": "C001",
+      "status": "confirmado",
+      "confirmado_em": "2026-11-30",
+      "atualizado_em": "2026-11-30T18:30:00-03:00",
+      "desconto_centavos": 1000,
+      "itens": [
+        {"id": "1", "produto": "Lasanha", "quantidade": 2, "preco_unitario_centavos": 5000}
+      ]
+    }
+  ],
+  "estornos": []
+}

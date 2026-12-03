@@ -1,0 +1,9 @@
+*.sqlite3
+*.sqlite3-*
+__pycache__/
+/dados/operacional/
+/logs/
+**/.pbi/
+.env
+.env.*
+/powerbi/*.pbix

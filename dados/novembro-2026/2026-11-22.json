@@ -1,0 +1,564 @@
+{
+  "pedidos": [
+    {
+      "canal": "direto",
+      "id": "NOV064",
+      "cliente_id": "C015",
+      "status": "confirmado",
+      "confirmado_em": "2026-11-22",
+      "atualizado_em": "2026-11-22T21:25:00-03:00",
+      "desconto_centavos": 0,
+      "itens": [
+        {
+          "id": "M08",
+          "produto": "Nhoque de batata ao sugo",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3290
+        }
+      ]
+    },
+    {
+      "canal": "direto",
+      "id": "NOV065",
+      "cliente_id": null,
+      "status": "confirmado",
+      "confirmado_em": "2026-11-22",
+      "atualizado_em": "2026-11-22T13:26:00-03:00",
+      "desconto_centavos": 0,
+      "itens": [
+        {
+          "id": "B01",
+          "produto": "Refrigerante em lata (350 ml)",
+          "quantidade": 1,
+          "preco_unitario_centavos": 690
+        },
+        {
+          "id": "M01",
+          "produto": "Lasanha à bolonhesa",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3990
+        },
+        {
+          "id": "M02",
+          "produto": "Lasanha de frango com requeijão",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3790
+        }
+      ]
+    },
+    {
+      "canal": "marketplace",
+      "id": "NOV066",
+      "cliente_id": "C003",
+      "status": "confirmado",
+      "confirmado_em": "2026-11-22",
+      "atualizado_em": "2026-11-22T18:20:00-03:00",
+      "desconto_centavos": 700,
+      "itens": [
+        {
+          "id": "B03",
+          "produto": "Guaravita",
+          "quantidade": 1,
+          "preco_unitario_centavos": 350
+        },
+        {
+          "id": "M08",
+          "produto": "Nhoque de batata ao sugo",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3290
+        }
+      ]
+    },
+    {
+      "canal": "marketplace",
+      "id": "NOV067",
+      "cliente_id": "C022",
+      "status": "confirmado",
+      "confirmado_em": "2026-11-24",
+      "atualizado_em": "2026-11-24T18:31:00-03:00",
+      "desconto_centavos": 0,
+      "itens": [
+        {
+          "id": "A01",
+          "produto": "Pão de alho gratinado",
+          "quantidade": 1,
+          "preco_unitario_centavos": 990
+        },
+        {
+          "id": "M02",
+          "produto": "Lasanha de frango com requeijão",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3790
+        }
+      ]
+    },
+    {
+      "canal": "direto",
+      "id": "NOV068",
+      "cliente_id": "C019",
+      "status": "confirmado",
+      "confirmado_em": "2026-11-24",
+      "atualizado_em": "2026-11-24T12:18:00-03:00",
+      "desconto_centavos": 0,
+      "itens": [
+        {
+          "id": "M03",
+          "produto": "Lasanha de berinjela",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3690
+        },
+        {
+          "id": "M06",
+          "produto": "Fettuccine Alfredo",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3690
+        }
+      ]
+    },
+    {
+      "canal": "marketplace",
+      "id": "NOV069",
+      "cliente_id": "C008",
+      "status": "confirmado",
+      "confirmado_em": "2026-11-24",
+      "atualizado_em": "2026-11-24T20:12:00-03:00",
+      "desconto_centavos": 700,
+      "itens": [
+        {
+          "id": "M02",
+          "produto": "Lasanha de frango com requeijão",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3790
+        },
+        {
+          "id": "M07",
+          "produto": "Penne com frango e brócolis",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3890
+        },
+        {
+          "id": "S01",
+          "produto": "Tiramisù",
+          "quantidade": 1,
+          "preco_unitario_centavos": 1790
+        }
+      ]
+    },
+    {
+      "canal": "direto",
+      "id": "NOV070",
+      "cliente_id": "C032",
+      "status": "confirmado",
+      "confirmado_em": "2026-11-25",
+      "atualizado_em": "2026-11-25T21:32:00-03:00",
+      "desconto_centavos": 0,
+      "itens": [
+        {
+          "id": "B03",
+          "produto": "Guaravita",
+          "quantidade": 1,
+          "preco_unitario_centavos": 350
+        },
+        {
+          "id": "M04",
+          "produto": "Espaguete à bolonhesa",
+          "quantidade": 2,
+          "preco_unitario_centavos": 3490
+        }
+      ]
+    },
+    {
+      "canal": "direto",
+      "id": "NOV071",
+      "cliente_id": "C024",
+      "status": "confirmado",
+      "confirmado_em": "2026-11-25",
+      "atualizado_em": "2026-11-25T21:36:00-03:00",
+      "desconto_centavos": 0,
+      "itens": [
+        {
+          "id": "M01",
+          "produto": "Lasanha à bolonhesa",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3990
+        },
+        {
+          "id": "M05",
+          "produto": "Penne ao molho de tomate e manjericão",
+          "quantidade": 1,
+          "preco_unitario_centavos": 2990
+        }
+      ]
+    },
+    {
+      "canal": "direto",
+      "id": "NOV072",
+      "cliente_id": "C023",
+      "status": "confirmado",
+      "confirmado_em": "2026-11-25",
+      "atualizado_em": "2026-11-25T18:24:00-03:00",
+      "desconto_centavos": 0,
+      "itens": [
+        {
+          "id": "M07",
+          "produto": "Penne com frango e brócolis",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3890
+        },
+        {
+          "id": "M11",
+          "produto": "Conchiglione de quatro queijos",
+          "quantidade": 1,
+          "preco_unitario_centavos": 4490
+        }
+      ]
+    },
+    {
+      "canal": "marketplace",
+      "id": "NOV073",
+      "cliente_id": "C013",
+      "status": "confirmado",
+      "confirmado_em": "2026-11-26",
+      "atualizado_em": "2026-11-26T18:30:00-03:00",
+      "desconto_centavos": 0,
+      "itens": [
+        {
+          "id": "B03",
+          "produto": "Guaravita",
+          "quantidade": 1,
+          "preco_unitario_centavos": 350
+        },
+        {
+          "id": "M01",
+          "produto": "Lasanha à bolonhesa",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3990
+        },
+        {
+          "id": "M03",
+          "produto": "Lasanha de berinjela",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3690
+        }
+      ]
+    },
+    {
+      "canal": "marketplace",
+      "id": "NOV074",
+      "cliente_id": "C008",
+      "status": "confirmado",
+      "confirmado_em": "2026-11-27",
+      "atualizado_em": "2026-11-27T18:30:00-03:00",
+      "desconto_centavos": 0,
+      "itens": [
+        {
+          "id": "B03",
+          "produto": "Guaravita",
+          "quantidade": 1,
+          "preco_unitario_centavos": 350
+        },
+        {
+          "id": "M09",
+          "produto": "Nhoque de batata à bolonhesa",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3790
+        },
+        {
+          "id": "M11",
+          "produto": "Conchiglione de quatro queijos",
+          "quantidade": 1,
+          "preco_unitario_centavos": 4490
+        }
+      ]
+    },
+    {
+      "canal": "direto",
+      "id": "NOV075",
+      "cliente_id": null,
+      "status": "confirmado",
+      "confirmado_em": "2026-11-27",
+      "atualizado_em": "2026-11-27T12:25:00-03:00",
+      "desconto_centavos": 500,
+      "itens": [
+        {
+          "id": "M07",
+          "produto": "Penne com frango e brócolis",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3890
+        },
+        {
+          "id": "M08",
+          "produto": "Nhoque de batata ao sugo",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3290
+        }
+      ]
+    },
+    {
+      "canal": "direto",
+      "id": "NOV076",
+      "cliente_id": "C020",
+      "status": "confirmado",
+      "confirmado_em": "2026-11-27",
+      "atualizado_em": "2026-11-27T20:52:00-03:00",
+      "desconto_centavos": 0,
+      "itens": [
+        {
+          "id": "M01",
+          "produto": "Lasanha à bolonhesa",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3990
+        },
+        {
+          "id": "M08",
+          "produto": "Nhoque de batata ao sugo",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3290
+        }
+      ]
+    },
+    {
+      "canal": "marketplace",
+      "id": "NOV077",
+      "cliente_id": "C015",
+      "status": "confirmado",
+      "confirmado_em": "2026-11-27",
+      "atualizado_em": "2026-11-27T21:15:00-03:00",
+      "desconto_centavos": 500,
+      "itens": [
+        {
+          "id": "B03",
+          "produto": "Guaravita",
+          "quantidade": 1,
+          "preco_unitario_centavos": 350
+        },
+        {
+          "id": "M05",
+          "produto": "Penne ao molho de tomate e manjericão",
+          "quantidade": 1,
+          "preco_unitario_centavos": 2990
+        }
+      ]
+    },
+    {
+      "canal": "direto",
+      "id": "NOV078",
+      "cliente_id": "C020",
+      "status": "confirmado",
+      "confirmado_em": "2026-11-27",
+      "atualizado_em": "2026-11-27T18:11:00-03:00",
+      "desconto_centavos": 0,
+      "itens": [
+        {
+          "id": "M03",
+          "produto": "Lasanha de berinjela",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3690
+        },
+        {
+          "id": "M05",
+          "produto": "Penne ao molho de tomate e manjericão",
+          "quantidade": 1,
+          "preco_unitario_centavos": 2990
+        }
+      ]
+    },
+    {
+      "canal": "marketplace",
+      "id": "NOV079",
+      "cliente_id": "C009",
+      "status": "confirmado",
+      "confirmado_em": "2026-11-27",
+      "atualizado_em": "2026-11-27T19:13:00-03:00",
+      "desconto_centavos": 0,
+      "itens": [
+        {
+          "id": "B01",
+          "produto": "Refrigerante em lata (350 ml)",
+          "quantidade": 1,
+          "preco_unitario_centavos": 690
+        },
+        {
+          "id": "M01",
+          "produto": "Lasanha à bolonhesa",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3990
+        },
+        {
+          "id": "M02",
+          "produto": "Lasanha de frango com requeijão",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3790
+        }
+      ]
+    },
+    {
+      "canal": "marketplace",
+      "id": "NOV080",
+      "cliente_id": "C004",
+      "status": "confirmado",
+      "confirmado_em": "2026-11-27",
+      "atualizado_em": "2026-11-27T21:43:00-03:00",
+      "desconto_centavos": 500,
+      "itens": [
+        {
+          "id": "M09",
+          "produto": "Nhoque de batata à bolonhesa",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3790
+        }
+      ]
+    },
+    {
+      "canal": "direto",
+      "id": "NOV081",
+      "cliente_id": "C007",
+      "status": "confirmado",
+      "confirmado_em": "2026-11-27",
+      "atualizado_em": "2026-11-27T19:14:00-03:00",
+      "desconto_centavos": 500,
+      "itens": [
+        {
+          "id": "B03",
+          "produto": "Guaravita",
+          "quantidade": 1,
+          "preco_unitario_centavos": 350
+        },
+        {
+          "id": "M02",
+          "produto": "Lasanha de frango com requeijão",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3790
+        },
+        {
+          "id": "M04",
+          "produto": "Espaguete à bolonhesa",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3490
+        }
+      ]
+    },
+    {
+      "canal": "direto",
+      "id": "NOV082",
+      "cliente_id": "C018",
+      "status": "confirmado",
+      "confirmado_em": "2026-11-28",
+      "atualizado_em": "2026-11-28T19:13:00-03:00",
+      "desconto_centavos": 500,
+      "itens": [
+        {
+          "id": "M03",
+          "produto": "Lasanha de berinjela",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3690
+        },
+        {
+          "id": "M07",
+          "produto": "Penne com frango e brócolis",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3890
+        }
+      ]
+    },
+    {
+      "canal": "marketplace",
+      "id": "NOV083",
+      "cliente_id": "C010",
+      "status": "confirmado",
+      "confirmado_em": "2026-11-28",
+      "atualizado_em": "2026-11-28T12:11:00-03:00",
+      "desconto_centavos": 700,
+      "itens": [
+        {
+          "id": "B02",
+          "produto": "Água com gás (500 ml)",
+          "quantidade": 1,
+          "preco_unitario_centavos": 500
+        },
+        {
+          "id": "M01",
+          "produto": "Lasanha à bolonhesa",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3990
+        },
+        {
+          "id": "M04",
+          "produto": "Espaguete à bolonhesa",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3490
+        }
+      ]
+    },
+    {
+      "canal": "marketplace",
+      "id": "NOV084",
+      "cliente_id": "C013",
+      "status": "confirmado",
+      "confirmado_em": "2026-11-28",
+      "atualizado_em": "2026-11-28T18:06:00-03:00",
+      "desconto_centavos": 700,
+      "itens": [
+        {
+          "id": "B01",
+          "produto": "Refrigerante em lata (350 ml)",
+          "quantidade": 1,
+          "preco_unitario_centavos": 690
+        },
+        {
+          "id": "M01",
+          "produto": "Lasanha à bolonhesa",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3990
+        },
+        {
+          "id": "M10",
+          "produto": "Ravióli de ricota e espinafre",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3990
+        }
+      ]
+    },
+    {
+      "canal": "direto",
+      "id": "NOV085",
+      "cliente_id": "C011",
+      "status": "confirmado",
+      "confirmado_em": "2026-11-28",
+      "atualizado_em": "2026-11-28T19:35:00-03:00",
+      "desconto_centavos": 0,
+      "itens": [
+        {
+          "id": "A02",
+          "produto": "Focaccia de alecrim",
+          "quantidade": 1,
+          "preco_unitario_centavos": 1190
+        },
+        {
+          "id": "M06",
+          "produto": "Fettuccine Alfredo",
+          "quantidade": 1,
+          "preco_unitario_centavos": 3690
+        }
+      ]
+    }
+  ],
+  "estornos": [
+    {
+      "canal": "marketplace",
+      "id": "NOV-E03",
+      "pedido_id": "NOV067",
+      "data": "2026-11-25",
+      "valor_centavos": 650,
+      "motivo": "Ajuste de cobrança"
+    },
+    {
+      "canal": "marketplace",
+      "id": "NOV-E04",
+      "pedido_id": "NOV067",
+      "data": "2026-11-26",
+      "valor_centavos": 450,
+      "motivo": "Ajuste de cobrança"
+    }
+  ]
+}

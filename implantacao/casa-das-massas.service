@@ -1,0 +1,18 @@
+[Unit]
+Description=Carga e exportação de dados da Casa das Massas
+
+[Service]
+Type=oneshot
+User=casa-massas
+Group=casa-massas
+WorkingDirectory=/opt/casa-das-massas
+ExecStart=/usr/bin/python3 -u /opt/casa-das-massas/operacao.py --entrada /srv/casa-das-massas/entrada --banco /var/lib/casa-das-massas/casa.sqlite3 --exportacao /srv/casa-das-massas/powerbi/base.json
+StateDirectory=casa-das-massas
+StateDirectoryMode=0700
+TimeoutStartSec=30min
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/srv/casa-das-massas/powerbi
+UMask=0027
